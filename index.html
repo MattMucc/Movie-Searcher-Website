@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <title>Movie Searcher</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar__wrapper">
+            <a href="#landing" class="logo">Movie <span class="logo__color">Searcher</span></a>
+            <div class="navbar__links">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="#footer" class="navbar__link">Contact</a>
+            </div>
+        </div>
+    </header>
+    <!-- LANDING -->
+    <section class="landing" id="landing">
+        <div class="landing__wrapper">
+            <h1 class="landing__title">Search for any movie, <span class="purple">instantly</span>!</h1>
+            <p class="landing__subtitle">Search millions of films by title, year, or genre!</p>
+            <form class="search-bar" id="search-bar">
+                <input type="text" class="search-bar__input" id="search-input" placeholder="e.g. The Dark Knight..." autocomplete="off"/>
+                <button type="submit" class="search-bar__button">Search</button>
+            </form>
+        </div>
+    </section>
+    <!-- RESULTS -->
+    <section class="results" id="results">
+        <div class="container">
+            <p class="results__status hidden" id="results-status"></p>
+            <div class="sort-bar hidden" id="sort-bar">
+                <label for="sort-select" class="sort-bar__label">Sort by:</label>
+                <select class="sort-bar__select" id="sort-select" onchange="onSortChange()">
+                    <option value="default">Default</option>
+                    <option value="az">Alphabetical A-Z</option>
+                    <option value="za">Alphabetical Z-A</option>
+                    <option value="newest">Newest to Oldest</option>
+                    <option value="oldest">Oldest to Newest</option>
+                </select>
+            </div>
+
+            <div class="movie-list" id="movie-list"></div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer__wrapper">
+            <div class="footer__brand">
+                <a href="#landing" class="footer__logo">Movie <span class="logo__color">Searcher</span></a>
+                <p class="footer__tagline">Your personal movie discovery companion!</p>
+            </div>
+            <div class="footer__links">
+                <h4 class="footer__heading">Navigation</h4>
+                <a href="index.html" class="footer__link">Home</a>
+                <a href="#home" class="footer__link">Search</a>
+            </div>
+            <div class="footer__contact">
+                <h4 class="footer__heading">Contact</h4>
+                <a href="mailto:mattmucciacciaro118@gmail.com" class="footer__link">mattmucciacciaro118@gmail.com</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>2026 Movie Searcher - Movie data provided by <a href="https://www.omdbapi.com/" target="_blank" class="footer__link">OMDb API</a></p>
+        </div>
+  </body>
+  <script src="index.js"></script>
+</html>

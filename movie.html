@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <title>Movie Details</title>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar__wrapper">
+            <a href="index.html" class="logo">Movie <span class="logo__color">Searcher</span></a>
+            <div class="navbar__links">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="#footer" class="navbar__link">Contact</a>
+            </div>
+        </div>
+    </header>
+    <!-- BACK BUTTON -->
+    <div class="movie-page__back">
+        <a href="index.html" class="back-btn">← Back to Search</a>
+    </div>
+    <!-- MOVIE DETAIL -->
+    <main class="movie-page" id="movie-page">
+        <p class="results__status" id="movie-status">Loading...</p>
+    </main>
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer__wrapper">
+            <div class="footer__brand">
+                <a href="index.html" class="footer__logo">Movie <span class="logo__color">Searcher</span></a>
+                <p class="footer__tagline">Your personal movie discovery companion!</p>
+            </div>
+            <div class="footer__links">
+                <h4 class="footer__heading">Navigation</h4>
+                <a href="index.html" class="footer__link">Home</a>
+                <a href="index.html" class="footer__link">Search</a>
+            </div>
+            <div class="footer__contact">
+                <h4 class="footer__heading">Contact</h4>
+                <a href="mailto:mattmucciacciaro118@gmail.com" class="footer__link">mattmucciacciaro118@gmail.com</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>2026 Movie Searcher - Movie data provided by <a href="https://www.omdbapi.com/" target="_blank" class="footer__link">OMDb API</a></p>
+        </div>
+    </footer>
+  </body>
+  <script src="movie.js"></script>
+</html>
