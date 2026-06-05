@@ -72,7 +72,7 @@ function movieToHTML(movie) {
 
 function goToMovie(imdbID) {
     localStorage.setItem("imdbID", imdbID);
-    window.location.href = `${window.location.origin}/movie.html`;
+    window.location.href = "movie.html";
 }
 
 function setStatus(message) {
